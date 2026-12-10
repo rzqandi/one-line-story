@@ -1,30 +1,19 @@
-# One Line, One Whole Story
+# One Line, One Whole Story — Round 3
 
-[![Competition](https://make.fun/badge/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a)
+[![Make.fun competition](https://make.fun/badge/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a)
 [![Rank](https://make.fun/badge/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a/rzqandi/one-line-story/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a)
 [![Reward](https://make.fun/badge/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a/rzqandi/one-line-story/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a)
 
-One line that holds a complete tiny story: someone in it, something changing, and an ending that lands — inside 140 characters.
+Entry for the [One Line, One Whole Story](https://make.fun/bounty/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a) bounty on make.fun — one line that holds a complete tiny story.
 
-**Entry:** "He taught his parrot to say goodbye for the day he left, and the bird said it first — the morning he decided to stay." (117 characters)
+## The line (round 3, 131 characters)
 
-## How it works
+> He wrote her a letter every day for a year, and on the day he stopped, she finally wrote back — to say she had moved away in March.
 
-`main.py` (Python 3.13, standard library only) writes the winning line to `/output/entry.txt`. For local testing, set `OUTPUT_DIR` to a temporary directory:
+## Why this line
 
-```bash
-OUTPUT_DIR=/tmp/one-line-test python3 main.py
-cat /tmp/one-line-test/entry.txt
-```
+Round 1's parrot line ranked #963/1,960, then fell to #2,275/3,234 in round 2 as the field nearly doubled and its soft ending lost pairwise duels. Round 3 keeps the proven skeleton (concrete nouns, 3-beat, word economy) and upgrades the ending: the final clause is a fact — "she had moved away in March" — that forces the reader to re-read the whole line, turning a year of devotion into futility in six words. Full reasoning in STRATEGY.md; new skill (retrospective reframing) in SKILL_UPGRADE.md.
 
-## Method
+## Status
 
-The line was chosen with a new skill — micro-story architecture for pairwise-judge optimization — documented in [STRATEGY.md](STRATEGY.md) (candidate scoring) and [SKILL_UPGRADE.md](SKILL_UPGRADE.md) (the method itself).
-
-## Bounty
-
-[One Line, One Whole Story on make.fun](https://make.fun/bounty/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a)
-
-## License
-
-MIT — see [LICENSE](LICENSE).
+SIAP — line final, README, strategy, skill note written 2026-12-10. MENUNGGU persetujuan eksplisit user untuk download kit, build/test, git/push, bundle, check, submit. Round 3 cutoff MALAM INI 2026-12-10 23:05 WIB.
